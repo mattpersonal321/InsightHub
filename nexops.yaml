@@ -1,0 +1,9 @@
+service:
+  name: InsightHub             # The name of the service
+  tier: service              # ingress | service | data
+
+dependencies:
+  # Reference other GitHub repositories tracked in NexOps
+  - repo: mattpersonal321/testing
+    type: api                # api | library | hard | soft
+    label: calls API         # Optional: text display on edge connection arrow
